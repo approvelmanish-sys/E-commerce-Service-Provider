@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+background: #004aad;
+color: #fff;
+padding: 15px;
+text-align: center;
+margin-top: 30px;
+}
+</style>
+</head>
+<body>
+<header>
+<h2>Grow Spare</h2>
+<p>Ecommerce Service Provider</p>
+</header>
+
+
+<section class="hero">
+<h1>Your Trusted Ecommerce Growth Partner</h1>
+<p>Amazon ● Flipkart ● Meesho Account Management</p>
+<h3>Contact: <a href="tel:8955591597" style="color:#004aad; text-decoration:none;">8955591597</a></h3>
+</section>
+
+
+<section class="services">
+<div class="service-box">
+<h3>E-commerce Account Management</h3>
+<p>₹4,999 / monthly</p>
+</div>
+<div class="service-box">
+<h3>GST Registration</h3>
+<p>₹2,500</p>
+</div>
+<div class="service-box">
+<h3>Trademark Registration</h3>
+<p>₹9,999</p>
+</div>
+<div class="service-box">
+<h3>Brand Approval</h3>
+<p>₹2,500</p>
+</div>
+<div class="service-box">
+<h3>Catalog Listing</h3>
+<p>₹25 per listing</p>
+</div>
+<div class="service-box">
+<h3>Product Photoshoot (without model)</h3>
+<p>₹350 per product</p>
+</div>
+</section>
+
+
+<footer>
+Grow Spare © 2025 | Contact: 8955591597
+</footer>
+</body>
+</html>
